@@ -1,0 +1,9 @@
+Copyright (c) 2026 tnkrgy. All rights reserved.
+
+This repository contains the public Home Assistant add-on manifest and
+documentation for the tnkrgy Solar Battery Optimiser. No licence is granted to
+copy, modify, distribute or use the application source, which is maintained
+privately.
+
+The container image is published so that Home Assistant installations can pull
+and run the add-on as intended.

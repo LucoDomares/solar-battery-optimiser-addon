@@ -1,0 +1,65 @@
+name: "tnkrgy Solar Battery Optimiser"
+version: "0.5.12"
+slug: "solar_battery_optimiser_agent"
+description: "Plans and drives a GoodWe ET-family home battery over local Modbus, using plans from the tnkrgy optimiser service."
+url: "https://github.com/LucoDomares/solar-battery-optimiser-addon"
+image: "ghcr.io/lucodomares/solar-battery-optimiser-agent"
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+init: false
+homeassistant_api: true
+map:
+  - data:rw
+
+options:
+  load_power_entity_id: "sensor.house_power"
+  inverter_brand: "GoodWe ESA"
+  inverter_host: ""
+  inverter_port: 502
+  battery_capacity_kwh: 10.0
+  monitor_only_mode: true
+  planning_start_time: "06:00"
+  debug_ignore_active_hours: false
+  pv_power_entity_id: ""
+  meter_total_energy_import_entity_id: "sensor.goodwe_meter_total_energy_import"
+  meter_total_energy_export_entity_id: "sensor.goodwe_meter_total_energy_export"
+  total_energy_import_entity_id: "sensor.goodwe_total_energy_import"
+  total_energy_export_entity_id: "sensor.goodwe_total_energy_export"
+  total_battery_charge_entity_id: "sensor.goodwe_total_battery_charge"
+  total_battery_discharge_entity_id: "sensor.goodwe_total_battery_discharge"
+  total_pv_generation_entity_id: "sensor.goodwe_total_pv_generation"
+  total_load_entity_id: "sensor.goodwe_total_load"
+  grid_power_entity_id: "sensor.goodwe_active_power"
+  battery_power_entity_id: "sensor.goodwe_battery_power"
+  battery_soc_entity_id: "sensor.goodwe_battery_state_of_charge"
+  planner_endpoint: "https://api.tnkrgy.com.au"
+  planner_site_id: ""
+  planner_api_key: ""
+
+schema:
+  load_power_entity_id: "str"
+  inverter_brand: "list(GoodWe ESA)"
+  inverter_host: "str"
+  inverter_port: "port"
+  battery_capacity_kwh: "float(0.01,1000)"
+  monitor_only_mode: "bool"
+  planning_start_time: "str"
+  debug_ignore_active_hours: "bool"
+  pv_power_entity_id: "str?"
+  meter_total_energy_import_entity_id: "str?"
+  meter_total_energy_export_entity_id: "str?"
+  total_energy_import_entity_id: "str?"
+  total_energy_export_entity_id: "str?"
+  total_battery_charge_entity_id: "str?"
+  total_battery_discharge_entity_id: "str?"
+  total_pv_generation_entity_id: "str?"
+  total_load_entity_id: "str?"
+  grid_power_entity_id: "str?"
+  battery_power_entity_id: "str?"
+  battery_soc_entity_id: "str?"
+  planner_endpoint: "str"
+  planner_site_id: "str"
+  planner_api_key: "password?"
