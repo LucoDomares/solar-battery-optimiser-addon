@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.14
+
+- Point the add-on page link at the tnkrgy website.
+
 ## 0.5.13
 
 - Generalised the public copy around local inverter communication.
