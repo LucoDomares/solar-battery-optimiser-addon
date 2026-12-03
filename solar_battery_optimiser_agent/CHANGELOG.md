@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.15
+
+- Show both the product page and add-on repository links on the Info tab.
+
 ## 0.5.14
 
 - Point the add-on page link at the tnkrgy website.

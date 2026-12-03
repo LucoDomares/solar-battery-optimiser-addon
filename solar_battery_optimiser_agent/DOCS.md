@@ -1,5 +1,7 @@
 # tnkrgy Solar Battery Optimiser
 
+**Links:** [tnkrgy.com.au](https://tnkrgy.com.au) · [Add-on repository](https://github.com/LucoDomares/solar-battery-optimiser-addon)
+
 Plans and drives a GoodWe ET-family home battery over your local network, using
 plans from the tnkrgy optimiser service.
 

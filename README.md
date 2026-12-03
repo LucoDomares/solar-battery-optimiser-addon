@@ -1,5 +1,7 @@
 # tnkrgy Solar Battery Optimiser — Home Assistant add-on
 
+**Links:** [tnkrgy.com.au](https://tnkrgy.com.au) · [Add-on repository](https://github.com/LucoDomares/solar-battery-optimiser-addon)
+
 This repository is the public Home Assistant add-on repository for the tnkrgy
 Solar Battery Optimiser. It contains the add-on manifest and documentation; the
 application source is maintained privately. The add-on runs a prebuilt container
