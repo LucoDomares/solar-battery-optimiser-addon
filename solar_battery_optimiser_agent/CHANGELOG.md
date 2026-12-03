@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.16
+
+- Header link points at the add-on repository; the Info tab links to the tnkrgy website.
+
 ## 0.5.15
 
 - Show both the product page and add-on repository links on the Info tab.
