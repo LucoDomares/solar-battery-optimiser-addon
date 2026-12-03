@@ -1,7 +1,7 @@
 name: "tnkrgy Solar Battery Optimiser"
-version: "0.5.12"
+version: "0.5.13"
 slug: "solar_battery_optimiser_agent"
-description: "Plans and drives a GoodWe ET-family home battery over local Modbus, using plans from the tnkrgy optimiser service."
+description: "Plans and drives a GoodWe ET-family home battery over your local network, using plans from the tnkrgy optimiser service."
 url: "https://github.com/LucoDomares/solar-battery-optimiser-addon"
 image: "ghcr.io/lucodomares/solar-battery-optimiser-agent"
 arch:

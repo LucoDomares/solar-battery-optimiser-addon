@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.13
+
+- Generalised the public copy around local inverter communication.
+
 ## 0.5.12
 
 - Public add-on repository with a prebuilt multi-architecture container image

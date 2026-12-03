@@ -13,7 +13,7 @@ This is a Home Assistant **add-on repository**, not a HACS repository.
   Home Assistant Container or Core).
 - A 64-bit Home Assistant installation. This includes Raspberry Pi 4 and Pi 5
   running the 64-bit Home Assistant OS. A 32-bit Pi installation is not supported.
-- A GoodWe ET-family inverter reachable over Modbus TCP on your home network.
+- A GoodWe ET-family inverter reachable on your home network with local control enabled.
 - A Home Assistant sensor that tracks whole-home power.
 - A tnkrgy account and a site API key.
 

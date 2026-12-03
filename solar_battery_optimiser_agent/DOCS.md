@@ -1,7 +1,7 @@
 # tnkrgy Solar Battery Optimiser
 
-Plans and drives a GoodWe ET-family home battery over local Modbus, using plans
-from the tnkrgy optimiser service.
+Plans and drives a GoodWe ET-family home battery over your local network, using
+plans from the tnkrgy optimiser service.
 
 ## Before you start
 
@@ -18,7 +18,7 @@ from the tnkrgy optimiser service.
 | `load_power_entity_id` | yes | Whole-home power sensor. |
 | `inverter_brand` | yes | `GoodWe ESA`. |
 | `inverter_host` | yes | Inverter LAN IP address. |
-| `inverter_port` | yes | Modbus TCP port, normally `502`. |
+| `inverter_port` | yes | Local control port, normally `502`. |
 | `battery_capacity_kwh` | yes | Usable battery capacity in kWh. Must match the portal. |
 | `monitor_only_mode` | yes | `true` = watch only; `false` = control the battery. |
 | `planning_start_time` | yes | Earliest local time the add-on may act. |
