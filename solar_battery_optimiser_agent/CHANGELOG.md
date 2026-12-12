@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.1
+
+- Log the EMS/export registers each cycle (read-only) to identify the forced-discharge path.
+
 ## 0.6.0
 
 - Observe and log the optimiser's planned export runs (monitor-only; no inverter writes yet).
