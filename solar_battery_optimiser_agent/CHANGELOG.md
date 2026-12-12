@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.4
+
+- Honour the site's export dry-run flag: log the would-be run, never write the EMS registers.
+
 ## 0.6.3
 
 - Plan log no longer calls scheduled exports "monitor-only"; it names the day.
