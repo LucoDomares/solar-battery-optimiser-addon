@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.3
+
+- Plan log no longer calls scheduled exports "monitor-only"; it names the day.
+
 ## 0.6.2
 
 - Execute the optimiser's export runs: forced discharge in the peak window with a live guard.
