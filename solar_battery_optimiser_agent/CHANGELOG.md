@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0
+
+- Observe and log the optimiser's planned export runs (monitor-only; no inverter writes yet).
+
 ## 0.5.16
 
 - Header link points at the add-on repository; the Info tab links to the tnkrgy website.
