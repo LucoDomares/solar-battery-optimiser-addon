@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.2
+
+- Execute the optimiser's export runs: forced discharge in the peak window with a live guard.
+
 ## 0.6.1
 
 - Log the EMS/export registers each cycle (read-only) to identify the forced-discharge path.
