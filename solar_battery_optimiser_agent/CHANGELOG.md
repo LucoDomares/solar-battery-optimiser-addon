@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.6
+
+- The live export guard now enforces the site's export limit: the meter target and its trim ceiling are capped at the configured kW.
+
 ## 0.6.5
 
 - Plan and control steps now name the planned export; the register probe stays in the add-on log.
