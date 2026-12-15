@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.5
+
+- Plan and control steps now name the planned export; the register probe stays in the add-on log.
+- Export windows account for solar still generating, so they open at the right power instead of the ceiling.
+- The inverter's discharge mode is written once per window rather than on every adjustment.
+- The live guard lifts the power back when export falls short of the target as the sun sets.
+
 ## 0.6.4
 
 - Honour the site's export dry-run flag: log the would-be run, never write the EMS registers.
