@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.7
+
+- Guard adjustments (lifts and trims) are spaced at least 30 minutes apart, so ordinary load changes no longer churn the inverter's setpoint.
+- Lift and trim steps are proportional: one correction takes the whole gap or excess.
+- The live guard's dead band stays 800 W wide when the site export limit is in play.
+- A re-planned segment is applied in one power write instead of clearing to AUTO first.
+
 ## 0.6.6
 
 - The live export guard now enforces the site's export limit: the meter target and its trim ceiling are capped at the configured kW.
