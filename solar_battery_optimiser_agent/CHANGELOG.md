@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.6.9
+
+- The export guard's dead band is narrowed from 800 W to 400 W, so the meter is held closer to the target between corrections.
+
+## 0.6.8
+
+- A re-planned export segment keeps its settled setpoint when the target has not changed, instead of re-seeding from the forecast and jumping back to the 6 kW clamp.
+- A new export segment's first apply clears the previous segment's adjustment cooldown, so its forecast seed is settled in one correction.
+- Guard loop tests cover the cooldown, proportional lifts and trims, reserve clears and re-plans.
+
 ## 0.6.7
 
 - Guard adjustments (lifts and trims) are spaced at least 30 minutes apart, so ordinary load changes no longer churn the inverter's setpoint.
