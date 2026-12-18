@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.10
+
+- The household load forecast now averages the last 5 days (the same window the forecast-accuracy learning uses) instead of 28 days, so the overnight reserve reflects recent use rather than a stale monthly average.
+- Export guard adjustments (lifts and trims) are spaced 15 minutes apart instead of 30, so the meter follows the target more closely as the sun fades.
+
 ## 0.6.9
 
 - The export guard's dead band is narrowed from 800 W to 400 W, so the meter is held closer to the target between corrections.
